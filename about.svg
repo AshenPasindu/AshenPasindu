@@ -1,0 +1,66 @@
+<svg width="900" height="360" viewBox="0 0 900 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="896" height="356" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+  
+  
+  <path d="M2 18C2 9.16344 9.16344 2 18 2H882C890.837 2 898 9.16344 898 18V46H2V18Z" fill="#F8FAFC" />
+  <line x1="2" y1="46" x2="898" y2="46" stroke="#E2E8F0" stroke-width="1.5" />
+  
+  
+  <circle cx="28" cy="24" r="6" fill="#FF5F56" />
+  <circle cx="48" cy="24" r="6" fill="#FFBD2E" />
+  <circle cx="68" cy="24" r="6" fill="#27C93F" />
+  
+  
+  <rect x="100" y="10" width="130" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+  <line x1="101" y1="46" x2="229" y2="46" stroke="#FFFFFF" stroke-width="3" />
+  <text x="165" y="33" text-anchor="middle" font-family="Consolas, Monaco, monospace" font-size="13" font-weight="600" fill="#2563EB">JS about.js</text>
+  <text x="860" y="30" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94A3B8">ashen-pasindu.vercel.app</text>
+  
+  
+  <line x1="560" y1="46" x2="560" y2="358" stroke="#E2E8F0" stroke-width="1.5" />
+  
+  
+  <g font-family="Consolas, Monaco, monospace" font-size="14">
+    <text x="26" y="88" fill="#94A3B8">1</text>
+    <text x="26" y="118" fill="#94A3B8">2</text>
+    <text x="26" y="148" fill="#94A3B8">3</text>
+    <text x="26" y="178" fill="#94A3B8">4</text>
+    <text x="26" y="208" fill="#94A3B8">5</text>
+    <text x="26" y="238" fill="#94A3B8">6</text>
+    <text x="26" y="268" fill="#94A3B8">7</text>
+    <text x="26" y="298" fill="#94A3B8">8</text>
+    
+    <text x="54" y="88" fill="#0F172A"><tspan fill="#2563EB" font-weight="bold">const</tspan> ashen = {</text>
+    <text x="72" y="118" fill="#0F172A">role: <tspan fill="#059669">"Full-Stack Developer &amp; AI Student"</tspan>,</text>
+    <text x="72" y="148" fill="#0F172A">studying: <tspan fill="#059669">"BSc (Hons) in IT (AI) @ SLIIT"</tspan>,</text>
+    <text x="72" y="178" fill="#0F172A">basedIn: <tspan fill="#059669">"Sri Lanka"</tspan>,</text>
+    <text x="72" y="208" fill="#0F172A">stack: [<tspan fill="#059669">"Java"</tspan>, <tspan fill="#059669">"Spring Boot"</tspan>, <tspan fill="#059669">"Python"</tspan>],</text>
+    <text x="72" y="238" fill="#0F172A">exploring: [<tspan fill="#059669">"RAG"</tspan>, <tspan fill="#059669">"FastAPI"</tspan>, <tspan fill="#059669">"3D Web"</tspan>],</text>
+    <text x="72" y="268" fill="#0F172A">askMeAbout: [<tspan fill="#059669">"Spring Boot"</tspan>, <tspan fill="#059669">"ML"</tspan>, <tspan fill="#059669">"MySQL"</tspan>]</text>
+    <text x="54" y="298" fill="#0F172A">};</text>
+  </g>
+  <text x="54" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94A3B8">JavaScript · UTF-8 · Sri Lanka, UTC+5:30</text>
+  
+  
+  <text x="595" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#2563EB">RIGHT NOW</text>
+  
+  <rect x="595" y="110" width="36" height="36" rx="8" fill="#EFF6FF" />
+  <text x="613" y="133" text-anchor="middle" font-size="16">🚀</text>
+  <text x="645" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Building</text>
+  <text x="645" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">Full-stack E-Commerce (Spring Boot)</text>
+  
+  <rect x="595" y="168" width="36" height="36" rx="8" fill="#EFF6FF" />
+  <text x="613" y="191" text-anchor="middle" font-size="16">🤖</text>
+  <text x="645" y="183" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Learning</text>
+  <text x="645" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">RAG systems &amp; AI Analytics APIs</text>
+  
+  <rect x="595" y="226" width="36" height="36" rx="8" fill="#EFF6FF" />
+  <text x="613" y="249" text-anchor="middle" font-size="16">🎓</text>
+  <text x="645" y="241" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Collaborating</text>
+  <text x="645" y="259" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748B">3D AI &amp; ML University Group Project</text>
+  
+  
+  <rect x="595" y="290" width="250" height="36" rx="18" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5" />
+  <circle cx="615" cy="308" r="5" fill="#22C55E" />
+  <text x="630" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#166534">Open to projects &amp; collabs</text>
+</svg>
