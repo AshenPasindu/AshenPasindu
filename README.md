@@ -5,33 +5,33 @@
 
 <br />
 
-<!-- Retype Animation (Typing SVG) -->
-<a href="https://ashen-pasindu.vercel.app/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&repeat=true&width=650&lines=Building+Full-Stack+Web+Applications;Exploring+AI+%26+Machine+Learning;AI+Undergraduate+%40+SLIIT;Visit+my+portfolio+at+ashen-pasindu.vercel.app" alt="Typing Animation" />
-</a>
-
-<br />
-
-<!-- Clean Icon-Only Social & Website Links (No Text Labels) -->
+<!-- Retype Animation (Centered Properly) -->
 <p align="center">
-  <a href="https://ashen-pasindu.vercel.app/" target="_blank" title="Visit My Portfolio Website">
-    <img src="https://img.shields.io/badge/-%232563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="36" alt="Website" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/ashen-pasindu-840b2040a/" target="_blank" title="LinkedIn">
-    <img src="https://img.shields.io/badge/-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:ashenpasixx@gmail.com" title="Email Me">
-    <img src="https://img.shields.io/badge/-%23FFFFFF?style=for-the-badge&logo=gmail&logoColor=%23EA4335" height="36" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/AshenPasindu" target="_blank" title="GitHub">
-    <img src="https://img.shields.io/badge/-%23181717?style=for-the-badge&logo=github&logoColor=white" height="36" alt="GitHub" />
+  <a href="https://ashen-pasindu.vercel.app/" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&repeat=true&width=600&lines=Building+Full-Stack+Web+Applications;Exploring+AI+%26+Machine+Learning;AI+Undergraduate+%40+SLIIT;Visit+my+portfolio+at+ashen-pasindu.vercel.app" alt="Typing Animation" />
   </a>
 </p>
 
-<!-- Subtle Gradient Divider Line (Like your friend's profile) -->
+<!-- Clean Rounded App-Style Icons (Website, LinkedIn, Gmail, GitHub) -->
+<p align="center">
+  <a href="https://ashen-pasindu.vercel.app/" target="_blank" title="Portfolio Website">
+    <img src="./web-icon.svg" width="44" height="44" alt="Portfolio Website" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ashen-pasindu-840b2040a/" target="_blank" title="LinkedIn">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="44" height="44" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:ashenpasixx@gmail.com" title="Gmail">
+    <img src="https://skillicons.dev/icons?i=gmail" width="44" height="44" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/AshenPasindu" target="_blank" title="GitHub">
+    <img src="https://skillicons.dev/icons?i=github&theme=light" width="44" height="44" alt="GitHub" />
+  </a>
+</p>
+
+<!-- Gradient Divider Line -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 </div>
