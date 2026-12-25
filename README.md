@@ -12,25 +12,29 @@
 
 <br />
 
-<!-- Website Icon & Social Badges -->
+<!-- Clean Icon-Only Social & Website Links (No Text Labels) -->
 <p align="center">
-  <a href="https://ashen-pasindu.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Visit%20My%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <a href="https://ashen-pasindu.vercel.app/" target="_blank" title="Visit My Portfolio Website">
+    <img src="https://img.shields.io/badge/-%232563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="36" alt="Website" />
   </a>
-  <a href="https://github.com/AshenPasindu" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ashen-pasindu-840b2040a/" target="_blank" title="LinkedIn">
+    <img src="https://img.shields.io/badge/-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36" alt="LinkedIn" />
   </a>
-  <a href="https://www.linkedin.com/in/ashen-pasindu-840b2040a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  &nbsp;
+  <a href="mailto:ashenpasixx@gmail.com" title="Email Me">
+    <img src="https://img.shields.io/badge/-%23FFFFFF?style=for-the-badge&logo=gmail&logoColor=%23EA4335" height="36" alt="Email" />
   </a>
-  <a href="mailto:ashenpasixx@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  &nbsp;
+  <a href="https://github.com/AshenPasindu" target="_blank" title="GitHub">
+    <img src="https://img.shields.io/badge/-%23181717?style=for-the-badge&logo=github&logoColor=white" height="36" alt="GitHub" />
   </a>
 </p>
 
-</div>
+<!-- Subtle Gradient Divider Line (Like your friend's profile) -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
----
+</div>
 
 ## About me
 
